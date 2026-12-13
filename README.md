@@ -1,16 +1,16 @@
-## Hi there 👋
+# Bonjour, je suis Emma 
 
-<!--
-**EmmaCrusiot/EmmaCrusiot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiante en M1 BBS à l'université de Toulouse. Je suis intéressée par la bioinformatique appliquée au diagnostic génétique. 
+Je recherche un stage de 2 mois en juin / juillet 2027.
 
-Here are some ideas to get you started:
+## Projets 
+- [Annotvar] : Un pipeline d'annotation et d'attribution de variants selon sept critères *in silico* de la classification ACMG. Les résultats sont comparés à ClinVar sur les gènes MYH7, YARS1 et SCN5A.
+**Ce pipeline n'est pas valide pour un usage clinique**
+- [EM-BLAST] : Des scripts permettant l'estimation de fréquences alléliques par algorithme EM et loi de Hardy-Weinberg et alignement par paire (BLAST) de séquence pour faire un clustering hiérarchique.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Outils 
+Python - Bash - R - SQL
+
+## Contact
+[LinkedIn](www.linkedin.com/in/emma-crusiot-53762a2b3)
+
