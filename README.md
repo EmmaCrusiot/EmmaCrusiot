@@ -1,6 +1,6 @@
 # Bonjour, je suis Emma 
 
-Étudiante en M1 BBS à l'université de Toulouse. Je suis intéressée par la bioinformatique appliquée au diagnostic génétique. 
+Étudiante en M1 BBS à l'université de Toulouse, je suis intéressée par la bioinformatique appliquée au diagnostic génétique. 
 Je recherche un stage de 2 mois en juin / juillet 2027.
 
 ## Projets 
